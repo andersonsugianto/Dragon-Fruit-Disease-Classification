@@ -1,0 +1,128 @@
+Outputs folder: /Users/andersonsugianto/Documents/CAPSTONE/untitled folder 2/outputs
+Training images: 506 (66 identical copies kept in the same CV fold)
+
+resnet50 + svm: 32 combinations x 5 folds = 160 fits (2048 features)
+Fitting 5 folds for each of 32 candidates, totalling 160 fits
+  CV F1 0.815 -> 0.911 | val F1 0.971 | test F1 0.962 | 4s | {'C': 0.01, 'class_weight': None, 'kernel': 'linear'}
+
+resnet50 + random_forest: 16 combinations x 5 folds = 80 fits (2048 features)
+Fitting 5 folds for each of 16 candidates, totalling 80 fits
+  CV F1 0.846 -> 0.865 | val F1 0.875 | test F1 0.934 | 11s | {'max_depth': None, 'max_features': 'sqrt', 'min_samples_leaf': 1, 'n_estimators': 200}
+
+resnet50 + knn: 20 combinations x 5 folds = 100 fits (2048 features)
+Fitting 5 folds for each of 20 candidates, totalling 100 fits
+  CV F1 0.763 -> 0.875 | val F1 0.870 | test F1 0.895 | 0s | {'metric': 'cosine', 'n_neighbors': 5, 'weights': 'distance'}
+
+resnet50 + xgboost: 24 combinations x 5 folds = 120 fits (2048 features)
+Fitting 5 folds for each of 24 candidates, totalling 120 fits
+  CV F1 0.870 -> 0.902 | val F1 0.943 | test F1 0.953 | 814s | {'colsample_bytree': 0.7, 'learning_rate': 0.1, 'max_depth': 3, 'n_estimators': 200}
+
+densenet121 + svm: 32 combinations x 5 folds = 160 fits (1024 features)
+Fitting 5 folds for each of 32 candidates, totalling 160 fits
+  CV F1 0.878 -> 0.916 | val F1 0.939 | test F1 0.990 | 2s | {'C': 100, 'class_weight': None, 'gamma': 'scale', 'kernel': 'rbf'}
+
+densenet121 + random_forest: 16 combinations x 5 folds = 80 fits (1024 features)
+Fitting 5 folds for each of 16 candidates, totalling 80 fits
+  CV F1 0.861 -> 0.855 | val F1 0.878 | test F1 0.922 | 11s | {'max_depth': None, 'max_features': 'sqrt', 'min_samples_leaf': 1, 'n_estimators': 200}
+
+densenet121 + knn: 20 combinations x 5 folds = 100 fits (1024 features)
+Fitting 5 folds for each of 20 candidates, totalling 100 fits
+  CV F1 0.836 -> 0.877 | val F1 0.871 | test F1 0.931 | 0s | {'metric': 'cosine', 'n_neighbors': 3, 'weights': 'distance'}
+
+densenet121 + xgboost: 24 combinations x 5 folds = 120 fits (1024 features)
+Fitting 5 folds for each of 24 candidates, totalling 120 fits
+  CV F1 0.845 -> 0.882 | val F1 0.883 | test F1 0.943 | 450s | {'colsample_bytree': 0.7, 'learning_rate': 0.3, 'max_depth': 6, 'n_estimators': 200}
+
+efficientnet_b0 + svm: 32 combinations x 5 folds = 160 fits (1280 features)
+Fitting 5 folds for each of 32 candidates, totalling 160 fits
+  CV F1 0.878 -> 0.944 | val F1 0.971 | test F1 0.991 | 2s | {'C': 0.01, 'class_weight': None, 'kernel': 'linear'}
+
+efficientnet_b0 + random_forest: 16 combinations x 5 folds = 80 fits (1280 features)
+Fitting 5 folds for each of 16 candidates, totalling 80 fits
+  CV F1 0.840 -> 0.864 | val F1 0.930 | test F1 0.952 | 15s | {'max_depth': None, 'max_features': 'sqrt', 'min_samples_leaf': 1, 'n_estimators': 500}
+
+efficientnet_b0 + knn: 20 combinations x 5 folds = 100 fits (1280 features)
+Fitting 5 folds for each of 20 candidates, totalling 100 fits
+  CV F1 0.878 -> 0.900 | val F1 0.872 | test F1 0.922 | 0s | {'metric': 'cosine', 'n_neighbors': 3, 'weights': 'distance'}
+
+efficientnet_b0 + xgboost: 24 combinations x 5 folds = 120 fits (1280 features)
+Fitting 5 folds for each of 24 candidates, totalling 120 fits
+  CV F1 0.885 -> 0.907 | val F1 0.961 | test F1 0.953 | 496s | {'colsample_bytree': 0.3, 'learning_rate': 0.05, 'max_depth': 3, 'n_estimators': 400}
+
+vit_b_16 + svm: 32 combinations x 5 folds = 160 fits (768 features)
+Fitting 5 folds for each of 32 candidates, totalling 160 fits
+  CV F1 0.894 -> 0.915 | val F1 0.931 | test F1 0.941 | 2s | {'C': 100, 'class_weight': None, 'gamma': 'scale', 'kernel': 'rbf'}
+
+vit_b_16 + random_forest: 16 combinations x 5 folds = 80 fits (768 features)
+Fitting 5 folds for each of 16 candidates, totalling 80 fits
+  CV F1 0.845 -> 0.854 | val F1 0.854 | test F1 0.913 | 10s | {'max_depth': None, 'max_features': 'sqrt', 'min_samples_leaf': 1, 'n_estimators': 200}
+
+vit_b_16 + knn: 20 combinations x 5 folds = 100 fits (768 features)
+Fitting 5 folds for each of 20 candidates, totalling 100 fits
+  CV F1 0.845 -> 0.874 | val F1 0.809 | test F1 0.923 | 0s | {'metric': 'euclidean', 'n_neighbors': 3, 'weights': 'distance'}
+
+vit_b_16 + xgboost: 24 combinations x 5 folds = 120 fits (768 features)
+Fitting 5 folds for each of 24 candidates, totalling 120 fits
+  CV F1 0.859 -> 0.883 | val F1 0.873 | test F1 0.913 | 356s | {'colsample_bytree': 0.7, 'learning_rate': 0.1, 'max_depth': 3, 'n_estimators': 200}
+
+fused_all + svm: 32 combinations x 5 folds = 160 fits (5120 features)
+Fitting 5 folds for each of 32 candidates, totalling 160 fits
+  CV F1 0.882 -> 0.946 | val F1 0.980 | test F1 0.972 | 15s | {'C': 0.01, 'class_weight': None, 'kernel': 'linear'}
+
+fused_all + random_forest: 16 combinations x 5 folds = 80 fits (5120 features)
+Fitting 5 folds for each of 16 candidates, totalling 80 fits
+  CV F1 0.873 -> 0.881 | val F1 0.889 | test F1 0.942 | 18s | {'max_depth': None, 'max_features': 'sqrt', 'min_samples_leaf': 1, 'n_estimators': 200}
+
+fused_all + knn: 20 combinations x 5 folds = 100 fits (5120 features)
+Fitting 5 folds for each of 20 candidates, totalling 100 fits
+  CV F1 0.836 -> 0.900 | val F1 0.919 | test F1 0.941 | 1s | {'metric': 'cosine', 'n_neighbors': 3, 'weights': 'uniform'}
+
+fused_all + xgboost: 24 combinations x 5 folds = 120 fits (5120 features)
+Fitting 5 folds for each of 24 candidates, totalling 120 fits
+  CV F1 0.894 -> 0.910 | val F1 0.952 | test F1 0.971 | 1626s | {'colsample_bytree': 0.7, 'learning_rate': 0.05, 'max_depth': 3, 'n_estimators': 200}
+
+=== All pipelines (sorted by tuned validation macro-F1) ===
+    feature_set    classifier  cv_f1_default  cv_f1_tuned  val_f1_default  val_f1_macro  test_f1_default  test_accuracy  test_f1_macro
+      fused_all           svm          0.882        0.946           0.881         0.980            0.933          0.972          0.972
+       resnet50           svm          0.815        0.911           0.833         0.971            0.895          0.963          0.962
+efficientnet_b0           svm          0.878        0.944           0.900         0.971            0.933          0.991          0.991
+efficientnet_b0       xgboost          0.885        0.907           0.961         0.961            0.972          0.954          0.953
+      fused_all       xgboost          0.894        0.910           0.942         0.952            0.971          0.972          0.971
+       resnet50       xgboost          0.870        0.902           0.935         0.943            0.945          0.954          0.953
+    densenet121           svm          0.878        0.916           0.876         0.939            0.924          0.991          0.990
+       vit_b_16           svm          0.894        0.915           0.868         0.931            0.921          0.945          0.941
+efficientnet_b0 random_forest          0.840        0.864           0.901         0.930            0.952          0.954          0.952
+      fused_all           knn          0.836        0.900           0.861         0.919            0.905          0.945          0.941
+      fused_all random_forest          0.873        0.881           0.892         0.889            0.923          0.945          0.942
+    densenet121       xgboost          0.845        0.882           0.902         0.883            0.943          0.945          0.943
+    densenet121 random_forest          0.861        0.855           0.878         0.878            0.922          0.927          0.922
+       resnet50 random_forest          0.846        0.865           0.865         0.875            0.934          0.936          0.934
+       vit_b_16       xgboost          0.859        0.883           0.854         0.873            0.885          0.917          0.913
+efficientnet_b0           knn          0.878        0.900           0.873         0.872            0.915          0.927          0.922
+    densenet121           knn          0.836        0.877           0.891         0.871            0.898          0.936          0.931
+       resnet50           knn          0.763        0.875           0.769         0.870            0.801          0.899          0.895
+       vit_b_16 random_forest          0.845        0.854           0.863         0.854            0.931          0.917          0.913
+       vit_b_16           knn          0.845        0.874           0.828         0.809            0.904          0.927          0.923
+
+=== Best pipeline (by val f1_macro): fused_all + svm ===
+Settings: {"C": 0.01, "class_weight": null, "kernel": "linear"}
+CV F1 0.946 ± 0.032 | val F1 0.980
+Test accuracy 0.972 | macro P 0.972 | macro R 0.973 | macro F1 0.972
+          class  precision  recall    f1  support
+    Anthracnose      0.944   0.944 0.944       18
+Brown_Stem_Spot      1.000   1.000 1.000       18
+    Gray_Blight      1.000   1.000 1.000       18
+        Healthy      1.000   1.000 1.000       20
+       Soft_Rot      1.000   0.895 0.944       19
+    Stem_Canker      0.889   1.000 0.941       16
+
+Test macro-F1, tuned - rows: feature set, cols: classifier
+classifier        knn  random_forest   svm  xgboost
+feature_set                                        
+densenet121     0.931          0.922 0.990    0.943
+efficientnet_b0 0.922          0.952 0.991    0.953
+fused_all       0.941          0.942 0.972    0.971
+resnet50        0.895          0.934 0.962    0.953
+vit_b_16        0.923          0.913 0.941    0.913
+
+Saved results to /Users/andersonsugianto/Documents/CAPSTONE/untitled folder 2/outputs/results and confusion matrices to /Users/andersonsugianto/Documents/CAPSTONE/untitled folder 2/outputs/figures/confusion_matrices

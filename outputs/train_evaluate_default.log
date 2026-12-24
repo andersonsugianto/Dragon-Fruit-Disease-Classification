@@ -1,0 +1,106 @@
+Outputs folder: /Users/andersonsugianto/Documents/CAPSTONE/untitled folder 2/outputs
+
+resnet50 + svm: default settings (2048 features)
+  CV F1 0.815 | val F1 0.833 | test F1 0.895 | fit 0.2s
+
+resnet50 + random_forest: default settings (2048 features)
+  CV F1 0.846 | val F1 0.865 | test F1 0.934 | fit 0.5s
+
+resnet50 + knn: default settings (2048 features)
+  CV F1 0.763 | val F1 0.769 | test F1 0.801 | fit 0.0s
+
+resnet50 + xgboost: default settings (2048 features)
+  CV F1 0.870 | val F1 0.935 | test F1 0.945 | fit 3.5s
+
+densenet121 + svm: default settings (1024 features)
+  CV F1 0.878 | val F1 0.876 | test F1 0.924 | fit 0.1s
+
+densenet121 + random_forest: default settings (1024 features)
+  CV F1 0.861 | val F1 0.878 | test F1 0.922 | fit 0.6s
+
+densenet121 + knn: default settings (1024 features)
+  CV F1 0.836 | val F1 0.891 | test F1 0.898 | fit 0.0s
+
+densenet121 + xgboost: default settings (1024 features)
+  CV F1 0.845 | val F1 0.902 | test F1 0.943 | fit 2.2s
+
+efficientnet_b0 + svm: default settings (1280 features)
+  CV F1 0.878 | val F1 0.900 | test F1 0.933 | fit 0.1s
+
+efficientnet_b0 + random_forest: default settings (1280 features)
+  CV F1 0.840 | val F1 0.901 | test F1 0.952 | fit 0.6s
+
+efficientnet_b0 + knn: default settings (1280 features)
+  CV F1 0.878 | val F1 0.873 | test F1 0.915 | fit 0.0s
+
+efficientnet_b0 + xgboost: default settings (1280 features)
+  CV F1 0.885 | val F1 0.961 | test F1 0.972 | fit 2.3s
+
+vit_b_16 + svm: default settings (768 features)
+  CV F1 0.894 | val F1 0.868 | test F1 0.921 | fit 0.1s
+
+vit_b_16 + random_forest: default settings (768 features)
+  CV F1 0.845 | val F1 0.863 | test F1 0.931 | fit 0.5s
+
+vit_b_16 + knn: default settings (768 features)
+  CV F1 0.845 | val F1 0.828 | test F1 0.904 | fit 0.0s
+
+vit_b_16 + xgboost: default settings (768 features)
+  CV F1 0.859 | val F1 0.854 | test F1 0.885 | fit 1.9s
+
+fused_all + svm: default settings (5120 features)
+  CV F1 0.882 | val F1 0.881 | test F1 0.933 | fit 0.5s
+
+fused_all + random_forest: default settings (5120 features)
+  CV F1 0.873 | val F1 0.892 | test F1 0.923 | fit 1.0s
+
+fused_all + knn: default settings (5120 features)
+  CV F1 0.836 | val F1 0.861 | test F1 0.905 | fit 0.0s
+
+fused_all + xgboost: default settings (5120 features)
+  CV F1 0.894 | val F1 0.942 | test F1 0.971 | fit 7.0s
+
+=== All pipelines, default settings (sorted by validation macro-F1) ===
+    feature_set    classifier  cv_f1  val_f1_macro  test_accuracy  test_f1_macro
+efficientnet_b0       xgboost  0.885         0.961          0.972          0.972
+      fused_all       xgboost  0.894         0.942          0.972          0.971
+       resnet50       xgboost  0.870         0.935          0.945          0.945
+    densenet121       xgboost  0.845         0.902          0.945          0.943
+efficientnet_b0 random_forest  0.840         0.901          0.954          0.952
+efficientnet_b0           svm  0.878         0.900          0.936          0.933
+      fused_all random_forest  0.873         0.892          0.927          0.923
+    densenet121           knn  0.836         0.891          0.899          0.898
+      fused_all           svm  0.882         0.881          0.936          0.933
+    densenet121 random_forest  0.861         0.878          0.927          0.922
+    densenet121           svm  0.878         0.876          0.927          0.924
+efficientnet_b0           knn  0.878         0.873          0.917          0.915
+       vit_b_16           svm  0.894         0.868          0.927          0.921
+       resnet50 random_forest  0.846         0.865          0.936          0.934
+       vit_b_16 random_forest  0.845         0.863          0.936          0.931
+      fused_all           knn  0.836         0.861          0.908          0.905
+       vit_b_16       xgboost  0.859         0.854          0.890          0.885
+       resnet50           svm  0.815         0.833          0.899          0.895
+       vit_b_16           knn  0.845         0.828          0.908          0.904
+       resnet50           knn  0.763         0.769          0.807          0.801
+
+=== Best pipeline (by val f1_macro): efficientnet_b0 + xgboost ===
+CV F1 0.885 ± 0.036 | val F1 0.961
+Test accuracy 0.972 | macro P 0.973 | macro R 0.972 | macro F1 0.972
+          class  precision  recall    f1  support
+    Anthracnose      0.900   1.000 0.947       18
+Brown_Stem_Spot      1.000   1.000 1.000       18
+    Gray_Blight      1.000   0.944 0.971       18
+        Healthy      1.000   1.000 1.000       20
+       Soft_Rot      1.000   0.947 0.973       19
+    Stem_Canker      0.938   0.938 0.938       16
+
+Test macro-F1, default - rows: feature set, cols: classifier
+classifier        knn  random_forest   svm  xgboost
+feature_set                                        
+densenet121     0.898          0.922 0.924    0.943
+efficientnet_b0 0.915          0.952 0.933    0.972
+fused_all       0.905          0.923 0.933    0.971
+resnet50        0.801          0.934 0.895    0.945
+vit_b_16        0.904          0.931 0.921    0.885
+
+Saved results to /Users/andersonsugianto/Documents/CAPSTONE/untitled folder 2/outputs/results_default and confusion matrices to /Users/andersonsugianto/Documents/CAPSTONE/untitled folder 2/outputs/figures/confusion_matrices_default

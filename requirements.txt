@@ -1,0 +1,10 @@
+torch>=2.2
+torchvision>=0.17
+scikit-learn>=1.4
+xgboost>=2.0
+numpy
+pandas
+pillow
+matplotlib
+tqdm
+opencv-python

@@ -1,0 +1,26 @@
+{
+  "resnet50": {
+    "device": "mps",
+    "total_seconds": 33.77,
+    "ms_per_image": 46.64,
+    "feature_dim": 2048
+  },
+  "densenet121": {
+    "device": "mps",
+    "total_seconds": 34.42,
+    "ms_per_image": 47.54,
+    "feature_dim": 1024
+  },
+  "efficientnet_b0": {
+    "device": "mps",
+    "total_seconds": 46.18,
+    "ms_per_image": 63.79,
+    "feature_dim": 1280
+  },
+  "vit_b_16": {
+    "device": "mps",
+    "total_seconds": 40.23,
+    "ms_per_image": 55.57,
+    "feature_dim": 768
+  }
+}

@@ -1,0 +1,6 @@
+feature_set,silhouette
+densenet121,0.0631
+vit_b_16,0.0469
+efficientnet_b0,0.0388
+fused_all,0.0357
+resnet50,-0.0015
